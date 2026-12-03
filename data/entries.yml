@@ -1,0 +1,1064 @@
+# Verification record for every entry in README.md (generated together with it).
+# verified_via: the primary record the title/year/venue (or repo metadata) were copied from.
+# checked: 2026-12-03. http_status: final HTTP status of `url` when checked (403 = publisher refuses bots; metadata confirmed via Crossref).
+entries:
+  - section: "Reviews & surveys"
+    name: "Machine-learning-guided directed evolution for protein engineering"
+    url: "https://doi.org/10.1038/s41592-019-0496-6"
+    type: paper
+    year: 2019
+    venue: "Nature Methods"
+    verified_via:
+      - "crossref:10.1038/s41592-019-0496-6"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Reviews & surveys"
+    name: "Machine learning for functional protein design"
+    url: "https://doi.org/10.1038/s41587-024-02127-0"
+    type: paper
+    year: 2024
+    venue: "Nature Biotechnology"
+    verified_via:
+      - "crossref:10.1038/s41587-024-02127-0"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Reviews & surveys"
+    name: "Designing proteins with language models"
+    url: "https://doi.org/10.1038/s41587-024-02123-4"
+    type: paper
+    year: 2024
+    venue: "Nature Biotechnology"
+    verified_via:
+      - "crossref:10.1038/s41587-024-02123-4"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Reviews & surveys"
+    name: "Computational and artificial intelligence-based methods for antibody development"
+    url: "https://doi.org/10.1016/j.tips.2022.12.005"
+    type: paper
+    year: 2023
+    venue: "Trends in Pharmacological Sciences"
+    verified_via:
+      - "crossref:10.1016/j.tips.2022.12.005"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Reviews & surveys"
+    name: "Antibody design using deep learning: from sequence and structure design to affinity maturation"
+    url: "https://doi.org/10.1093/bib/bbae307"
+    type: paper
+    year: 2024
+    venue: "Briefings in Bioinformatics"
+    verified_via:
+      - "crossref:10.1093/bib/bbae307"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Reviews & surveys"
+    name: "Advances in computational structure-based antibody design"
+    url: "https://doi.org/10.1016/j.sbi.2022.102379"
+    type: paper
+    year: 2022
+    venue: "Current Opinion in Structural Biology"
+    verified_via:
+      - "crossref:10.1016/j.sbi.2022.102379"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Protein language models"
+    name: "Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences"
+    url: "https://doi.org/10.1073/pnas.2016239118"
+    type: paper
+    year: 2021
+    venue: "PNAS"
+    links:
+      - {label: "code (archived)", url: "https://github.com/Biohub/esm-archive", verified_via: "github:Biohub/esm-archive"}
+    verified_via:
+      - "crossref:10.1073/pnas.2016239118"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Protein language models"
+    name: "Evolutionary-scale prediction of atomic-level protein structure with a language model"
+    url: "https://doi.org/10.1126/science.ade2574"
+    type: paper
+    year: 2023
+    venue: "Science"
+    links:
+      - {label: "code (archived)", url: "https://github.com/Biohub/esm-archive", verified_via: "github:Biohub/esm-archive"}
+    verified_via:
+      - "crossref:10.1126/science.ade2574"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Protein language models"
+    name: "Language models enable zero-shot prediction of the effects of mutations on protein function"
+    url: "https://doi.org/10.1101/2021.07.09.450648"
+    type: paper
+    year: 2021
+    venue: "bioRxiv / NeurIPS 2021"
+    links:
+      - {label: "code (archived)", url: "https://github.com/Biohub/esm-archive", verified_via: "github:Biohub/esm-archive"}
+    verified_via:
+      - "biorxiv-api:10.1101/2021.07.09.450648"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Protein language models"
+    name: "Simulating 500 million years of evolution with a language model"
+    url: "https://doi.org/10.1126/science.ads0018"
+    type: paper
+    year: 2025
+    venue: "Science"
+    links:
+      - {label: "code", url: "https://github.com/Biohub/esm", verified_via: "github:Biohub/esm"}
+    verified_via:
+      - "crossref:10.1126/science.ads0018"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Protein language models"
+    name: "ProtTrans: Toward Understanding the Language of Life Through Self-Supervised Learning"
+    url: "https://doi.org/10.1109/TPAMI.2021.3095381"
+    type: paper
+    year: 2022
+    venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+    links:
+      - {label: "code", url: "https://github.com/agemagician/ProtTrans", verified_via: "github:agemagician/ProtTrans"}
+    verified_via:
+      - "crossref:10.1109/TPAMI.2021.3095381"
+    http_status: 202
+    checked: 2026-12-03
+  - section: "Protein language models"
+    name: "Large language models generate functional protein sequences across diverse families"
+    url: "https://doi.org/10.1038/s41587-022-01618-2"
+    type: paper
+    year: 2023
+    venue: "Nature Biotechnology"
+    links:
+      - {label: "code", url: "https://github.com/salesforce/progen", verified_via: "github:salesforce/progen"}
+    verified_via:
+      - "crossref:10.1038/s41587-022-01618-2"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Protein language models"
+    name: "ProGen2: Exploring the Boundaries of Protein Language Models"
+    url: "https://arxiv.org/abs/2206.13517"
+    type: paper
+    year: 2022
+    venue: "arXiv"
+    links:
+      - {label: "code", url: "https://github.com/salesforce/progen", verified_via: "github:salesforce/progen"}
+    verified_via:
+      - "arxiv-api:2206.13517"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Protein language models"
+    name: "SaProt: Protein Language Modeling with Structure-aware Vocabulary"
+    url: "https://doi.org/10.1101/2023.10.01.560349"
+    type: paper
+    year: 2023
+    venue: "bioRxiv / ICLR 2024"
+    links:
+      - {label: "code", url: "https://github.com/westlake-repl/SaProt", verified_via: "github:westlake-repl/SaProt"}
+    verified_via:
+      - "biorxiv-api:10.1101/2023.10.01.560349"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Protein language models"
+    name: "Tranception: protein fitness prediction with autoregressive transformers and inference-time retrieval"
+    url: "https://arxiv.org/abs/2205.13760"
+    type: paper
+    year: 2022
+    venue: "arXiv / ICML 2022"
+    links:
+      - {label: "code", url: "https://github.com/OATML-Markslab/Tranception", verified_via: "github:OATML-Markslab/Tranception"}
+    verified_via:
+      - "arxiv-api:2205.13760"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Antibody language & generative models"
+    name: "AbLang: an antibody language model for completing antibody sequences"
+    url: "https://doi.org/10.1093/bioadv/vbac046"
+    type: paper
+    year: 2022
+    venue: "Bioinformatics Advances"
+    links:
+      - {label: "code", url: "https://github.com/oxpig/AbLang", verified_via: "github:oxpig/AbLang"}
+    verified_via:
+      - "crossref:10.1093/bioadv/vbac046"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Antibody language & generative models"
+    name: "Addressing the antibody germline bias and its effect on language models for improved antibody design"
+    url: "https://doi.org/10.1093/bioinformatics/btae618"
+    type: paper
+    year: 2024
+    venue: "Bioinformatics"
+    links:
+      - {label: "code", url: "https://github.com/oxpig/AbLang2", verified_via: "github:oxpig/AbLang2"}
+    verified_via:
+      - "crossref:10.1093/bioinformatics/btae618"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Antibody language & generative models"
+    name: "Deciphering antibody affinity maturation with language models and weakly supervised learning"
+    url: "https://arxiv.org/abs/2112.07782"
+    type: paper
+    year: 2021
+    venue: "arXiv / NeurIPS 2021 MLSB workshop"
+    links:
+      - {label: "code", url: "https://github.com/jeffreyruffolo/AntiBERTy", verified_via: "github:jeffreyruffolo/AntiBERTy"}
+    verified_via:
+      - "arxiv-api:2112.07782"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Antibody language & generative models"
+    name: "IgLM: Infilling language modeling for antibody sequence design"
+    url: "https://doi.org/10.1016/j.cels.2023.10.001"
+    type: paper
+    year: 2023
+    venue: "Cell Systems"
+    links:
+      - {label: "code", url: "https://github.com/Graylab/IgLM", verified_via: "github:Graylab/IgLM"}
+    licence_note: "⚠️ JHU academic licence: non-commercial, non-profit use only"
+    verified_via:
+      - "crossref:10.1016/j.cels.2023.10.001"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Antibody language & generative models"
+    name: "Large scale paired antibody language models"
+    url: "https://doi.org/10.1371/journal.pcbi.1012646"
+    type: paper
+    year: 2024
+    venue: "PLOS Computational Biology"
+    verified_via:
+      - "crossref:10.1371/journal.pcbi.1012646"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Antibody language & generative models"
+    name: "Efficient evolution of human antibodies from general protein language models"
+    url: "https://doi.org/10.1038/s41587-023-01763-2"
+    type: paper
+    year: 2023
+    venue: "Nature Biotechnology"
+    links:
+      - {label: "code", url: "https://github.com/brianhie/efficient-evolution", verified_via: "github:brianhie/efficient-evolution"}
+    verified_via:
+      - "crossref:10.1038/s41587-023-01763-2"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Antibody language & generative models"
+    name: "Unsupervised evolution of protein and antibody complexes with a structure-informed language model"
+    url: "https://doi.org/10.1126/science.adk8946"
+    type: paper
+    year: 2024
+    venue: "Science"
+    verified_via:
+      - "crossref:10.1126/science.adk8946"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Structure prediction"
+    subsection: "General"
+    name: "Highly accurate protein structure prediction with AlphaFold"
+    url: "https://doi.org/10.1038/s41586-021-03819-2"
+    type: paper
+    year: 2021
+    venue: "Nature"
+    links:
+      - {label: "code", url: "https://github.com/google-deepmind/alphafold", verified_via: "github:google-deepmind/alphafold"}
+    verified_via:
+      - "crossref:10.1038/s41586-021-03819-2"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Structure prediction"
+    subsection: "General"
+    name: "Protein complex prediction with AlphaFold-Multimer"
+    url: "https://doi.org/10.1101/2021.10.04.463034"
+    type: paper
+    year: 2021
+    venue: "bioRxiv"
+    verified_via:
+      - "biorxiv-api:10.1101/2021.10.04.463034"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Structure prediction"
+    subsection: "General"
+    name: "Accurate structure prediction of biomolecular interactions with AlphaFold 3"
+    url: "https://doi.org/10.1038/s41586-024-07487-w"
+    type: paper
+    year: 2024
+    venue: "Nature"
+    links:
+      - {label: "code", url: "https://github.com/google-deepmind/alphafold3", verified_via: "github:google-deepmind/alphafold3"}
+    licence_note: "⚠️ code Apache-2.0; weights only under Google's terms of use, limited to non-commercial use"
+    verified_via:
+      - "crossref:10.1038/s41586-024-07487-w"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Structure prediction"
+    subsection: "General"
+    name: "Accurate prediction of protein structures and interactions using a three-track neural network"
+    url: "https://doi.org/10.1126/science.abj8754"
+    type: paper
+    year: 2021
+    venue: "Science"
+    links:
+      - {label: "code", url: "https://github.com/RosettaCommons/RoseTTAFold", verified_via: "github:RosettaCommons/RoseTTAFold"}
+    verified_via:
+      - "crossref:10.1126/science.abj8754"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Structure prediction"
+    subsection: "General"
+    name: "OpenFold: retraining AlphaFold2 yields new insights into its learning mechanisms and capacity for generalization"
+    url: "https://doi.org/10.1038/s41592-024-02272-z"
+    type: paper
+    year: 2024
+    venue: "Nature Methods"
+    links:
+      - {label: "code", url: "https://github.com/aqlaboratory/openfold", verified_via: "github:aqlaboratory/openfold"}
+    verified_via:
+      - "crossref:10.1038/s41592-024-02272-z"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Structure prediction"
+    subsection: "General"
+    name: "ColabFold: making protein folding accessible to all"
+    url: "https://doi.org/10.1038/s41592-022-01488-1"
+    type: paper
+    year: 2022
+    venue: "Nature Methods"
+    links:
+      - {label: "code", url: "https://github.com/sokrypton/ColabFold", verified_via: "github:sokrypton/ColabFold"}
+    verified_via:
+      - "crossref:10.1038/s41592-022-01488-1"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Structure prediction"
+    subsection: "General"
+    name: "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction"
+    url: "https://doi.org/10.1101/2025.06.14.659707"
+    type: paper
+    year: 2025
+    venue: "bioRxiv"
+    links:
+      - {label: "code", url: "https://github.com/jwohlwend/boltz", verified_via: "github:jwohlwend/boltz"}
+    verified_via:
+      - "biorxiv-api:10.1101/2025.06.14.659707"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Structure prediction"
+    subsection: "General"
+    name: "Chai-1: Decoding the molecular interactions of life"
+    url: "https://doi.org/10.1101/2024.10.10.615955"
+    type: paper
+    year: 2024
+    venue: "bioRxiv"
+    links:
+      - {label: "code", url: "https://github.com/chaidiscovery/chai-lab", verified_via: "github:chaidiscovery/chai-lab"}
+    verified_via:
+      - "biorxiv-api:10.1101/2024.10.10.615955"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Structure prediction"
+    subsection: "Antibody-specific"
+    name: "Fast, accurate antibody structure prediction from deep learning on massive set of natural antibodies"
+    url: "https://doi.org/10.1038/s41467-023-38063-x"
+    type: paper
+    year: 2023
+    venue: "Nature Communications"
+    links:
+      - {label: "code", url: "https://github.com/Graylab/IgFold", verified_via: "github:Graylab/IgFold"}
+    licence_note: "⚠️ JHU academic licence: non-commercial, non-profit use only"
+    verified_via:
+      - "crossref:10.1038/s41467-023-38063-x"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Structure prediction"
+    subsection: "Antibody-specific"
+    name: "ImmuneBuilder: Deep-Learning models for predicting the structures of immune proteins"
+    url: "https://doi.org/10.1038/s42003-023-04927-7"
+    type: paper
+    year: 2023
+    venue: "Communications Biology"
+    links:
+      - {label: "code", url: "https://github.com/oxpig/ImmuneBuilder", verified_via: "github:oxpig/ImmuneBuilder"}
+    verified_via:
+      - "crossref:10.1038/s42003-023-04927-7"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Protein & antibody design"
+    name: "De novo design of protein structure and function with RFdiffusion"
+    url: "https://doi.org/10.1038/s41586-023-06415-8"
+    type: paper
+    year: 2023
+    venue: "Nature"
+    links:
+      - {label: "code", url: "https://github.com/RosettaCommons/RFdiffusion", verified_via: "github:RosettaCommons/RFdiffusion"}
+    verified_via:
+      - "crossref:10.1038/s41586-023-06415-8"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Protein & antibody design"
+    name: "Robust deep learning–based protein sequence design using ProteinMPNN"
+    url: "https://doi.org/10.1126/science.add2187"
+    type: paper
+    year: 2022
+    venue: "Science"
+    links:
+      - {label: "code", url: "https://github.com/dauparas/ProteinMPNN", verified_via: "github:dauparas/ProteinMPNN"}
+    verified_via:
+      - "crossref:10.1126/science.add2187"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Protein & antibody design"
+    name: "Learning inverse folding from millions of predicted structures"
+    url: "https://doi.org/10.1101/2022.04.10.487779"
+    type: paper
+    year: 2022
+    venue: "bioRxiv"
+    links:
+      - {label: "code (archived)", url: "https://github.com/Biohub/esm-archive", verified_via: "github:Biohub/esm-archive"}
+    verified_via:
+      - "biorxiv-api:10.1101/2022.04.10.487779"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Protein & antibody design"
+    name: "One-shot design of functional protein binders with BindCraft"
+    url: "https://doi.org/10.1038/s41586-025-09429-6"
+    type: paper
+    year: 2025
+    venue: "Nature"
+    links:
+      - {label: "code", url: "https://github.com/martinpacesa/BindCraft", verified_via: "github:martinpacesa/BindCraft"}
+    licence_note: "⚠️ needs PyRosetta (licence required for commercial use)"
+    verified_via:
+      - "crossref:10.1038/s41586-025-09429-6"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Protein & antibody design"
+    name: "BoltzGen: Toward Universal Binder Design"
+    url: "https://doi.org/10.1101/2025.11.20.689494"
+    type: paper
+    year: 2025
+    venue: "bioRxiv"
+    links:
+      - {label: "code", url: "https://github.com/HannesStark/boltzgen", verified_via: "github:HannesStark/boltzgen"}
+    verified_via:
+      - "biorxiv-api:10.1101/2025.11.20.689494"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Protein & antibody design"
+    name: "Atomically accurate de novo design of antibodies with RFdiffusion"
+    url: "https://doi.org/10.1038/s41586-025-09721-5"
+    type: paper
+    year: 2025
+    venue: "Nature"
+    links:
+      - {label: "code", url: "https://github.com/RosettaCommons/RFantibody", verified_via: "github:RosettaCommons/RFantibody"}
+    verified_via:
+      - "crossref:10.1038/s41586-025-09721-5"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Protein & antibody design"
+    name: "Efficient generation of epitope-targeted antibodies with Germinal"
+    url: "https://doi.org/10.1038/s41587-026-03187-0"
+    type: paper
+    year: 2026
+    venue: "Nature Biotechnology"
+    links:
+      - {label: "code", url: "https://github.com/SantiagoMille/germinal", verified_via: "github:SantiagoMille/germinal"}
+    licence_note: "⚠️ needs PyRosetta (academic licence)"
+    verified_via:
+      - "crossref:10.1038/s41587-026-03187-0"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Protein & antibody design"
+    name: "Zero-shot antibody design in a 24-well plate"
+    url: "https://doi.org/10.1101/2025.07.05.663018"
+    type: paper
+    year: 2025
+    venue: "bioRxiv"
+    verified_via:
+      - "biorxiv-api:10.1101/2025.07.05.663018"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Protein & antibody design"
+    name: "Antigen-Specific Antibody Design and Optimization with Diffusion-Based Generative Models for Protein Structures"
+    url: "https://doi.org/10.1101/2022.07.10.499510"
+    type: paper
+    year: 2022
+    venue: "bioRxiv / NeurIPS 2022"
+    links:
+      - {label: "code (archived)", url: "https://github.com/luost26/diffab", verified_via: "github:luost26/diffab"}
+    verified_via:
+      - "biorxiv-api:10.1101/2022.07.10.499510"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Protein & antibody design"
+    name: "End-to-End Full-Atom Antibody Design"
+    url: "https://arxiv.org/abs/2302.00203"
+    type: paper
+    year: 2023
+    venue: "arXiv / ICML 2023"
+    links:
+      - {label: "code", url: "https://github.com/THUNLP-MT/dyMEAN", verified_via: "github:THUNLP-MT/dyMEAN"}
+    verified_via:
+      - "arxiv-api:2302.00203"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Protein & antibody design"
+    name: "Optimization of therapeutic antibodies by predicting antigen specificity from antibody sequence via deep learning"
+    url: "https://doi.org/10.1038/s41551-021-00699-9"
+    type: paper
+    year: 2021
+    venue: "Nature Biomedical Engineering"
+    verified_via:
+      - "crossref:10.1038/s41551-021-00699-9"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Developability, stability & solubility"
+    name: "Five computational developability guidelines for therapeutic antibody profiling"
+    url: "https://doi.org/10.1073/pnas.1810576116"
+    type: paper
+    year: 2019
+    venue: "PNAS"
+    links:
+      - {label: "web server", url: "https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/sabpred/tap", verified_via: "url-check"}
+    verified_via:
+      - "crossref:10.1073/pnas.1810576116"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Developability, stability & solubility"
+    name: "Biophysical properties of the clinical-stage antibody landscape"
+    url: "https://doi.org/10.1073/pnas.1616408114"
+    type: paper
+    year: 2017
+    venue: "PNAS"
+    verified_via:
+      - "crossref:10.1073/pnas.1616408114"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Developability, stability & solubility"
+    name: "PROPERMAB: an integrative framework for in silico prediction of antibody developability using machine learning"
+    url: "https://doi.org/10.1101/2024.10.10.616558"
+    type: paper
+    year: 2024
+    venue: "bioRxiv"
+    verified_via:
+      - "biorxiv-api:10.1101/2024.10.10.616558"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Developability, stability & solubility"
+    name: "Optimization of therapeutic antibodies for reduced self-association and non-specific binding via interpretable machine learning"
+    url: "https://doi.org/10.1038/s41551-023-01074-6"
+    type: paper
+    year: 2023
+    venue: "Nature Biomedical Engineering"
+    verified_via:
+      - "crossref:10.1038/s41551-023-01074-6"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Developability, stability & solubility"
+    name: "Mega-scale experimental analysis of protein folding stability in biology and design"
+    url: "https://doi.org/10.1038/s41586-023-06328-6"
+    type: paper
+    year: 2023
+    venue: "Nature"
+    verified_via:
+      - "crossref:10.1038/s41586-023-06328-6"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Developability, stability & solubility"
+    name: "Transfer learning to leverage larger datasets for improved prediction of protein stability changes"
+    url: "https://doi.org/10.1073/pnas.2314853121"
+    type: paper
+    year: 2024
+    venue: "PNAS"
+    links:
+      - {label: "code", url: "https://github.com/Kuhlman-Lab/ThermoMPNN", verified_via: "github:Kuhlman-Lab/ThermoMPNN"}
+    verified_via:
+      - "crossref:10.1073/pnas.2314853121"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Developability, stability & solubility"
+    name: "NetSolP: predicting protein solubility in Escherichia coli using language models"
+    url: "https://doi.org/10.1093/bioinformatics/btab801"
+    type: paper
+    year: 2021
+    venue: "Bioinformatics"
+    links:
+      - {label: "code", url: "https://github.com/teevee112/NetSolP-1.0", verified_via: "github:teevee112/NetSolP-1.0"}
+    verified_via:
+      - "crossref:10.1093/bioinformatics/btab801"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Developability, stability & solubility"
+    name: "The CamSol Method of Rational Design of Protein Mutants with Enhanced Solubility"
+    url: "https://doi.org/10.1016/j.jmb.2014.09.026"
+    type: paper
+    year: 2015
+    venue: "Journal of Molecular Biology"
+    verified_via:
+      - "crossref:10.1016/j.jmb.2014.09.026"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Immunogenicity & humanness"
+    name: "BioPhi: A platform for antibody design, humanization, and humanness evaluation based on natural antibody repertoires and deep learning"
+    url: "https://doi.org/10.1080/19420862.2021.2020203"
+    type: paper
+    year: 2022
+    venue: "mAbs"
+    links:
+      - {label: "code", url: "https://github.com/Merck/BioPhi", verified_via: "github:Merck/BioPhi"}
+    verified_via:
+      - "crossref:10.1080/19420862.2021.2020203"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Immunogenicity & humanness"
+    name: "Humanization of antibodies using a machine learning approach on large-scale repertoire data"
+    url: "https://doi.org/10.1093/bioinformatics/btab434"
+    type: paper
+    year: 2021
+    venue: "Bioinformatics"
+    verified_via:
+      - "crossref:10.1093/bioinformatics/btab434"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Immunogenicity & humanness"
+    name: "Humatch - fast, gene-specific joint humanisation of antibody heavy and light chains"
+    url: "https://doi.org/10.1080/19420862.2024.2434121"
+    type: paper
+    year: 2024
+    venue: "mAbs"
+    links:
+      - {label: "code", url: "https://github.com/oxpig/Humatch", verified_via: "github:oxpig/Humatch"}
+    verified_via:
+      - "crossref:10.1080/19420862.2024.2434121"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Immunogenicity & humanness"
+    name: "Assessing antibody and nanobody nativeness for hit selection and humanization with AbNatiV"
+    url: "https://doi.org/10.1038/s42256-023-00778-3"
+    type: paper
+    year: 2024
+    venue: "Nature Machine Intelligence"
+    links:
+      - {label: "code (PyPI)", url: "https://pypi.org/project/abnativ/", verified_via: "pypi-json:abnativ"}
+    licence_note: "⚠️ PyPI package listed as CC BY-NC-SA 4.0 (non-commercial)"
+    verified_via:
+      - "crossref:10.1038/s42256-023-00778-3"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Immunogenicity & humanness"
+    name: "Monoclonal antibody humanness score and its applications"
+    url: "https://doi.org/10.1186/1472-6750-13-55"
+    type: paper
+    year: 2013
+    venue: "BMC Biotechnology"
+    verified_via:
+      - "crossref:10.1186/1472-6750-13-55"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Immunogenicity & humanness"
+    name: "NetMHCpan-4.1 and NetMHCIIpan-4.0: improved predictions of MHC antigen presentation by concurrent motif deconvolution and integration of MS MHC eluted ligand data"
+    url: "https://doi.org/10.1093/nar/gkaa379"
+    type: paper
+    year: 2020
+    venue: "Nucleic Acids Research"
+    links:
+      - {label: "web server", url: "https://services.healthtech.dtu.dk/services/NetMHCIIpan-4.0/", verified_via: "url-check"}
+    licence_note: "⚠️ standalone download for academic users; others must contact DTU"
+    verified_via:
+      - "crossref:10.1093/nar/gkaa379"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Formulation & manufacturability"
+    name: "Machine learning prediction of antibody aggregation and viscosity for high concentration formulation development of protein therapeutics"
+    url: "https://doi.org/10.1080/19420862.2022.2026208"
+    type: paper
+    year: 2022
+    venue: "mAbs"
+    verified_via:
+      - "crossref:10.1080/19420862.2022.2026208"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Formulation & manufacturability"
+    name: "In-silico prediction of concentration-dependent viscosity curves for monoclonal antibody solutions"
+    url: "https://doi.org/10.1080/19420862.2017.1285479"
+    type: paper
+    year: 2017
+    venue: "mAbs"
+    verified_via:
+      - "crossref:10.1080/19420862.2017.1285479"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Formulation & manufacturability"
+    name: "Predictive modeling of concentration-dependent viscosity behavior of monoclonal antibody solutions using artificial neural networks"
+    url: "https://doi.org/10.1080/19420862.2023.2169440"
+    type: paper
+    year: 2023
+    venue: "mAbs"
+    verified_via:
+      - "crossref:10.1080/19420862.2023.2169440"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Formulation & manufacturability"
+    name: "Monoclonal antibody developability from early assay panels: machine learning for formulation and pharmacokinetic risk"
+    url: "https://doi.org/10.1088/3049-477x/aeafbf"
+    type: paper
+    year: 2026
+    venue: "Machine Learning: Health"
+    links:
+      - {label: "preprint", url: "https://doi.org/10.1101/2025.10.31.685722", verified_via: "biorxiv-api:10.1101/2025.10.31.685722"}
+    verified_via:
+      - "crossref:10.1088/3049-477x/aeafbf"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Formulation & manufacturability"
+    name: "Prediction of delayed retention of antibodies in hydrophobic interaction chromatography from sequence using machine learning"
+    url: "https://doi.org/10.1093/bioinformatics/btx519"
+    type: paper
+    year: 2017
+    venue: "Bioinformatics"
+    verified_via:
+      - "crossref:10.1093/bioinformatics/btx519"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Formulation & manufacturability"
+    name: "Design of therapeutic proteins with enhanced stability"
+    url: "https://doi.org/10.1073/pnas.0904191106"
+    type: paper
+    year: 2009
+    venue: "PNAS"
+    verified_via:
+      - "crossref:10.1073/pnas.0904191106"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Datasets & databases"
+    name: "SAbDab: the Structural Antibody Database"
+    url: "https://sabdab.opig.stats.ox.ac.uk/"
+    type: dataset
+    year: 2013
+    venue: "Nucleic Acids Research"
+    paper_url: "https://doi.org/10.1093/nar/gkt1043"
+    paper_title: "SAbDab: the structural antibody database"
+    verified_via:
+      - "crossref:10.1093/nar/gkt1043"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Datasets & databases"
+    name: "Thera-SAbDab"
+    url: "https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/therasabdab"
+    type: dataset
+    year: 2019
+    venue: "Nucleic Acids Research"
+    paper_url: "https://doi.org/10.1093/nar/gkz827"
+    paper_title: "Thera-SAbDab: the Therapeutic Structural Antibody Database"
+    verified_via:
+      - "crossref:10.1093/nar/gkz827"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Datasets & databases"
+    name: "OAS: Observed Antibody Space"
+    url: "https://opig.stats.ox.ac.uk/webapps/oas/"
+    type: dataset
+    year: 2021
+    venue: "Protein Science"
+    paper_url: "https://doi.org/10.1002/pro.4205"
+    paper_title: "Observed Antibody Space: A diverse database of cleaned, annotated, and translated unpaired and paired antibody sequences"
+    verified_via:
+      - "crossref:10.1002/pro.4205"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Datasets & databases"
+    name: "PLAbDab: Patent and Literature Antibody Database"
+    url: "https://opig.stats.ox.ac.uk/webapps/plabdab/"
+    type: dataset
+    year: 2023
+    venue: "Nucleic Acids Research"
+    paper_url: "https://doi.org/10.1093/nar/gkad1056"
+    paper_title: "The Patent and Literature Antibody Database (PLAbDab): an evolving reference set of functionally diverse, literature-annotated antibody sequences and structures"
+    links:
+      - {label: "code", url: "https://github.com/oxpig/PLAbDab", verified_via: "github:oxpig/PLAbDab"}
+    verified_via:
+      - "crossref:10.1093/nar/gkad1056"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Datasets & databases"
+    name: "AB-Bind database"
+    url: "https://github.com/sarahsirin/AB-Bind-Database"
+    type: dataset
+    year: 2015
+    venue: "Protein Science"
+    paper_url: "https://doi.org/10.1002/pro.2829"
+    paper_title: "AB‐Bind: Antibody binding mutational database for computational affinity predictions"
+    verified_via:
+      - "crossref:10.1002/pro.2829"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Datasets & databases"
+    name: "SKEMPI 2.0"
+    url: "https://life.bsc.es/pid/skempi2"
+    type: dataset
+    year: 2018
+    venue: "Bioinformatics"
+    paper_url: "https://doi.org/10.1093/bioinformatics/bty635"
+    paper_title: "SKEMPI 2.0: an updated benchmark of changes in protein–protein binding energy, kinetics and thermodynamics upon mutation"
+    verified_via:
+      - "crossref:10.1093/bioinformatics/bty635"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Datasets & databases"
+    name: "Protein Data Bank (RCSB PDB)"
+    url: "https://www.rcsb.org/"
+    type: dataset
+    year: 2018
+    venue: "Nucleic Acids Research"
+    paper_url: "https://doi.org/10.1093/nar/gky949"
+    paper_title: "Protein Data Bank: the single global archive for 3D macromolecular structure data"
+    verified_via:
+      - "crossref:10.1093/nar/gky949"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Datasets & databases"
+    name: "UniProt"
+    url: "https://www.uniprot.org/"
+    type: dataset
+    year: 2024
+    venue: "Nucleic Acids Research"
+    paper_url: "https://doi.org/10.1093/nar/gkae1010"
+    paper_title: "UniProt: the Universal Protein Knowledgebase in 2025"
+    verified_via:
+      - "crossref:10.1093/nar/gkae1010"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Datasets & databases"
+    name: "AlphaFold Protein Structure Database"
+    url: "https://alphafold.ebi.ac.uk/"
+    type: dataset
+    year: 2023
+    venue: "Nucleic Acids Research"
+    paper_url: "https://doi.org/10.1093/nar/gkad1011"
+    paper_title: "AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences"
+    verified_via:
+      - "crossref:10.1093/nar/gkad1011"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Datasets & databases"
+    name: "IEDB: Immune Epitope Database"
+    url: "https://www.iedb.org/"
+    type: dataset
+    year: 2024
+    venue: "Nucleic Acids Research"
+    paper_url: "https://doi.org/10.1093/nar/gkae1092"
+    paper_title: "The Immune Epitope Database (IEDB): 2024 update"
+    verified_via:
+      - "crossref:10.1093/nar/gkae1092"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Datasets & databases"
+    name: "Unconstrained generation of synthetic antibody–antigen structures to guide machine learning methodology for antibody specificity prediction"
+    url: "https://doi.org/10.1038/s43588-022-00372-4"
+    type: paper
+    year: 2022
+    venue: "Nature Computational Science"
+    links:
+      - {label: "code", url: "https://github.com/csi-greifflab/Absolut", verified_via: "github:csi-greifflab/Absolut"}
+    verified_via:
+      - "crossref:10.1038/s43588-022-00372-4"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Benchmarks"
+    name: "ProteinGym: Large-Scale Benchmarks for Protein Fitness Prediction and Design"
+    url: "https://proceedings.neurips.cc/paper_files/paper/2023/hash/cac723e5ff29f65e3fcbb0739ae91bee-Abstract-Datasets_and_Benchmarks.html"
+    type: paper
+    year: 2023
+    venue: "NeurIPS 2023 Datasets & Benchmarks"
+    paper_url: "https://doi.org/10.1101/2023.12.07.570727"
+    paper_title: "ProteinGym: Large-Scale Benchmarks for Protein Design and Fitness Prediction"
+    links:
+      - {label: "code", url: "https://github.com/OATML-Markslab/ProteinGym", verified_via: "github:OATML-Markslab/ProteinGym"}
+      - {label: "web", url: "https://proteingym.org/", verified_via: "url-check"}
+    verified_via:
+      - "biorxiv-api:10.1101/2023.12.07.570727"
+      - "neurips-proceedings-page-title"
+      - "github-readme-bibtex:OATML-Markslab/ProteinGym"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Benchmarks"
+    name: "FLIP: Benchmark tasks in fitness landscape inference for proteins"
+    url: "https://doi.org/10.1101/2021.11.09.467890"
+    type: paper
+    year: 2021
+    venue: "bioRxiv / NeurIPS 2021 Datasets & Benchmarks"
+    links:
+      - {label: "code", url: "https://github.com/J-SNACKKB/FLIP", verified_via: "github:J-SNACKKB/FLIP"}
+    verified_via:
+      - "biorxiv-api:10.1101/2021.11.09.467890"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Benchmarks"
+    name: "Evaluating Protein Transfer Learning with TAPE"
+    url: "https://arxiv.org/abs/1906.08230"
+    type: paper
+    year: 2019
+    venue: "arXiv / NeurIPS 2019"
+    links:
+      - {label: "code", url: "https://github.com/songlab-cal/tape", verified_via: "github:songlab-cal/tape"}
+    verified_via:
+      - "arxiv-api:1906.08230"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Benchmarks"
+    name: "PEER: A Comprehensive and Multi-Task Benchmark for Protein Sequence Understanding"
+    url: "https://arxiv.org/abs/2206.02096"
+    type: paper
+    year: 2022
+    venue: "arXiv / NeurIPS 2022 Datasets & Benchmarks"
+    links:
+      - {label: "code", url: "https://github.com/DeepGraphLearning/PEER_Benchmark", verified_via: "github:DeepGraphLearning/PEER_Benchmark"}
+    verified_via:
+      - "arxiv-api:2206.02096"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Benchmarks"
+    name: "Critical assessment of methods of protein structure prediction (CASP)—Round XV"
+    url: "https://doi.org/10.1002/prot.26617"
+    type: paper
+    year: 2023
+    venue: "Proteins: Structure, Function, and Bioinformatics"
+    links:
+      - {label: "web", url: "https://predictioncenter.org/", verified_via: "url-check"}
+    verified_via:
+      - "crossref:10.1002/prot.26617"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Benchmarks"
+    name: "Therapeutics Data Commons: Machine Learning Datasets and Tasks for Drug Discovery and Development"
+    url: "https://arxiv.org/abs/2102.09548"
+    type: paper
+    year: 2021
+    venue: "arXiv / NeurIPS 2021 Datasets & Benchmarks"
+    links:
+      - {label: "code", url: "https://github.com/mims-harvard/TDC", verified_via: "github:mims-harvard/TDC"}
+    verified_via:
+      - "arxiv-api:2102.09548"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Benchmarks"
+    name: "Evaluation of AlphaFold antibody–antigen modeling with implications for improving predictive accuracy"
+    url: "https://doi.org/10.1002/pro.4865"
+    type: paper
+    year: 2023
+    venue: "Protein Science"
+    verified_via:
+      - "crossref:10.1002/pro.4865"
+    http_status: 403
+    checked: 2026-12-03
+  - section: "Tools & libraries"
+    name: "Biopython"
+    url: "https://biopython.org/"
+    type: tool
+    year: 2009
+    venue: "Bioinformatics"
+    paper_url: "https://doi.org/10.1093/bioinformatics/btp163"
+    paper_title: "Biopython: freely available Python tools for computational molecular biology and bioinformatics"
+    links:
+      - {label: "code", url: "https://github.com/biopython/biopython", verified_via: "github:biopython/biopython"}
+    verified_via:
+      - "crossref:10.1093/bioinformatics/btp163"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Tools & libraries"
+    name: "PyRosetta"
+    url: "https://www.pyrosetta.org/"
+    type: tool
+    year: 2010
+    venue: "Bioinformatics"
+    paper_url: "https://doi.org/10.1093/bioinformatics/btq007"
+    paper_title: "PyRosetta: a script-based interface for implementing molecular modeling algorithms using Rosetta"
+    licence_note: "⚠️ free for academic and non-profit use; commercial licence is paid"
+    verified_via:
+      - "crossref:10.1093/bioinformatics/btq007"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Tools & libraries"
+    name: "FoldX"
+    url: "https://foldxsuite.crg.eu/"
+    type: tool
+    year: 2005
+    venue: "Nucleic Acids Research"
+    paper_url: "https://doi.org/10.1093/nar/gki387"
+    paper_title: "The FoldX web server: an online force field"
+    licence_note: "⚠️ academic licence; commercial licence is separate"
+    verified_via:
+      - "crossref:10.1093/nar/gki387"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Tools & libraries"
+    name: "ANARCI"
+    url: "https://github.com/oxpig/ANARCI"
+    type: tool
+    year: 2015
+    venue: "Bioinformatics"
+    paper_url: "https://doi.org/10.1093/bioinformatics/btv552"
+    paper_title: "ANARCI: antigen receptor numbering and receptor classification"
+    verified_via:
+      - "crossref:10.1093/bioinformatics/btv552"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Tools & libraries"
+    name: "AbNumber"
+    url: "https://github.com/prihoda/AbNumber"
+    type: code
+    year: 2020
+    venue: "GitHub"
+    verified_via:
+      - "github:prihoda/AbNumber"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Tools & libraries"
+    name: "IgBLAST"
+    url: "https://ncbi.github.io/igblast/"
+    type: tool
+    year: 2013
+    venue: "Nucleic Acids Research"
+    paper_url: "https://doi.org/10.1093/nar/gkt382"
+    paper_title: "IgBLAST: an immunoglobulin variable domain sequence analysis tool"
+    links:
+      - {label: "code", url: "https://github.com/ncbi/igblast", verified_via: "github:ncbi/igblast"}
+    verified_via:
+      - "crossref:10.1093/nar/gkt382"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Tools & libraries"
+    name: "Foldseek"
+    url: "https://github.com/steineggerlab/foldseek"
+    type: tool
+    year: 2023
+    venue: "Nature Biotechnology"
+    paper_url: "https://doi.org/10.1038/s41587-023-01773-0"
+    paper_title: "Fast and accurate protein structure search with Foldseek"
+    verified_via:
+      - "crossref:10.1038/s41587-023-01773-0"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Tools & libraries"
+    name: "MMseqs2"
+    url: "https://github.com/soedinglab/MMseqs2"
+    type: tool
+    year: 2017
+    venue: "Nature Biotechnology"
+    paper_url: "https://doi.org/10.1038/nbt.3988"
+    paper_title: "MMseqs2 enables sensitive protein sequence searching for the analysis of massive data sets"
+    verified_via:
+      - "crossref:10.1038/nbt.3988"
+    http_status: 200
+    checked: 2026-12-03
+  - section: "Tools & libraries"
+    name: "SAbPred"
+    url: "https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/sabpred"
+    type: tool
+    year: 2016
+    venue: "Nucleic Acids Research"
+    paper_url: "https://doi.org/10.1093/nar/gkw361"
+    paper_title: "SAbPred: a structure-based antibody prediction server"
+    verified_via:
+      - "crossref:10.1093/nar/gkw361"
+    http_status: 200
+    checked: 2026-12-03

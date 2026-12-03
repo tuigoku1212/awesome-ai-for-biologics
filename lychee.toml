@@ -1,0 +1,10 @@
+# Link-check configuration, used by .github/workflows/links.yml
+# Publisher sites (doi.org redirects) often answer automated requests with 403/429.
+# Those DOIs are verified separately through the Crossref API (see CONTRIBUTING.md),
+# so 403 and 429 are accepted here instead of producing false alarms.
+accept = ["200..=299", "403", "429"]
+max_retries = 3
+retry_wait_time = 5
+timeout = 30
+max_concurrency = 8
+user_agent = "Mozilla/5.0 (compatible; awesome-list-link-check/1.0)"
